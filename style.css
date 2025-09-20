@@ -1,0 +1,24 @@
+html {
+    scroll-behavior: smooth;
+}
+body{
+    background-color: red;
+    font-family: "Arial, sans-serif " ;
+}
+.m-heading{
+    font-family: "roboto", sans-serif;
+}
+.text-white{
+    color: white;
+}
+.main-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("image.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+
+}
